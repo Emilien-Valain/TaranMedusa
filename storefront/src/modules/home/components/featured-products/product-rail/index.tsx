@@ -14,7 +14,8 @@ export default async function ProductRail({
 }) {
   const { products } = collection
 
-  if (!products) {
+  // Sans ids, /store/products renverrait tout le catalogue.
+  if (!products?.length) {
     return null
   }
 
