@@ -122,9 +122,11 @@ const Hero = ({ isLoggedIn }: { isLoggedIn: boolean }) => {
           </>
         )}
         </div>
+        {/* Bandeau réduction pro masqué pour l'instant
         <p className="mt-5 text-sm font-semibold text-white bg-[#0d2b5e]/90 border border-[#0099d6] rounded-full px-5 py-2 shadow-lg">
           <span className="text-[#0099d6]">Réduction</span> sur tout le catalogue pour les professionnels
         </p>
+        */}
       </div>
 
       {/* Wave SVG separator at the bottom */}
